@@ -1,0 +1,154 @@
+{
+  "rows": [
+    {
+      "n": 1,
+      "text": "Цикл for дозволяє повторити блок коду для кожного елемента списку.",
+      "gold": "програмування",
+      "prompt": "програмування",
+      "rag": "програмування",
+      "finetune": "програмування",
+      "rag_sources": [
+        "programming.txt",
+        "programming.txt",
+        "programming.txt"
+      ],
+      "rag_best_score": 0.762
+    },
+    {
+      "n": 2,
+      "text": "Модель навчається на розмічених прикладах і передбачає клас нового об'єкта.",
+      "gold": "штучний інтелект",
+      "prompt": "штучний інтелект",
+      "rag": "штучний інтелект",
+      "finetune": "штучний інтелект",
+      "rag_sources": [
+        "artificial_intelligence.txt",
+        "artificial_intelligence.txt",
+        "artificial_intelligence.txt"
+      ],
+      "rag_best_score": 0.759
+    },
+    {
+      "n": 3,
+      "text": "Запит SELECT з умовою WHERE повертає лише рядки, які відповідають умові.",
+      "gold": "бази даних",
+      "prompt": "бази даних",
+      "rag": "бази даних",
+      "finetune": "бази даних",
+      "rag_sources": [
+        "databases.txt",
+        "databases.txt",
+        "programming.txt"
+      ],
+      "rag_best_score": 0.708
+    },
+    {
+      "n": 4,
+      "text": "Маршрутизатор передає пакети між різними підмережами за IP-адресою.",
+      "gold": "комп'ютерні мережі",
+      "prompt": "комп'ютерні мережі",
+      "rag": "комп'ютерні мережі",
+      "finetune": "комп'ютерні мережі",
+      "rag_sources": [
+        "networks.txt",
+        "networks.txt",
+        "networks.txt"
+      ],
+      "rag_best_score": 0.776
+    },
+    {
+      "n": 5,
+      "text": "Функція повертає результат обчислень за допомогою оператора return.",
+      "gold": "програмування",
+      "prompt": "програмування",
+      "rag": "програмування",
+      "finetune": "програмування",
+      "rag_sources": [
+        "programming.txt",
+        "programming.txt",
+        "programming.txt"
+      ],
+      "rag_best_score": 0.728
+    },
+    {
+      "n": 6,
+      "text": "Протокол TCP гарантує доставку даних у правильному порядку.",
+      "gold": "комп'ютерні мережі",
+      "prompt": "комп'ютерні мережі",
+      "rag": "комп'ютерні мережі",
+      "finetune": "комп'ютерні мережі",
+      "rag_sources": [
+        "networks.txt",
+        "networks.txt",
+        "programming.txt"
+      ],
+      "rag_best_score": 0.74
+    },
+    {
+      "n": 7,
+      "text": "Первинний ключ однозначно ідентифікує кожен запис у таблиці.",
+      "gold": "бази даних",
+      "prompt": "бази даних",
+      "rag": "бази даних",
+      "finetune": "бази даних",
+      "rag_sources": [
+        "databases.txt",
+        "databases.txt",
+        "databases.txt"
+      ],
+      "rag_best_score": 0.75
+    },
+    {
+      "n": 8,
+      "text": "Велика мовна модель генерує текст, передбачаючи наступний токен.",
+      "gold": "штучний інтелект",
+      "prompt": "штучний інтелект",
+      "rag": "штучний інтелект",
+      "finetune": "штучний інтелект",
+      "rag_sources": [
+        "artificial_intelligence.txt",
+        "artificial_intelligence.txt",
+        "programming.txt"
+      ],
+      "rag_best_score": 0.76
+    },
+    {
+      "n": 9,
+      "text": "Індекс прискорює пошук рядків, але сповільнює додавання нових записів.",
+      "gold": "бази даних",
+      "prompt": "бази даних",
+      "rag": "бази даних",
+      "finetune": "бази даних",
+      "rag_sources": [
+        "databases.txt",
+        "databases.txt",
+        "programming.txt"
+      ],
+      "rag_best_score": 0.745
+    },
+    {
+      "n": 10,
+      "text": "Для навчання нейромережі на Python використовують бібліотеку PyTorch.",
+      "gold": "штучний інтелект",
+      "prompt": "штучний інтелект",
+      "rag": "штучний інтелект",
+      "finetune": "штучний інтелект",
+      "rag_sources": [
+        "artificial_intelligence.txt",
+        "programming.txt",
+        "artificial_intelligence.txt"
+      ],
+      "rag_best_score": 0.758
+    }
+  ],
+  "correct": {
+    "prompt": 10,
+    "rag": 10,
+    "finetune": 10
+  },
+  "accuracy": {
+    "prompt": 1.0,
+    "rag": 1.0,
+    "finetune": 1.0
+  }
+}
